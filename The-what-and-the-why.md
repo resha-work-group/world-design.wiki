@@ -1,6 +1,6 @@
 ## A;live
 
-A;live is meant to be the prequel to the main game, explaining the background and why everything works the way it does. It's concept is to be a short 2D RPG with a variety of minigames to master the different tests in part 1 and a sort of dungeon-crawler, with the goal of learning instead of fighting, in part 2.
+A;live is meant to be the prequel to ReSha, explaining the background and why everything works the way it does. Its concept is to be a short 2D RPG with a variety of minigames to master the different tests in part 1 and a sort of dungeon-crawler, with the goal of learning instead of fighting, in part 2.
 
 ### Story
 
