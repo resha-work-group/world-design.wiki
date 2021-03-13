@@ -15,6 +15,19 @@ It is meant to be a short story, which can be casually played through in a few h
 
 ## [UNNAMED 1]
 
+This game should be a demo or teaser and can be used to test mechanics. It is a short, limited-scope game in the ReSha world. It should be a 2D Dungeon Crawler, to make development really simple. The target is a few hours of game-play max.
+
+### Story
+
+There will be no story. The aim is to come up with different items and their stats for the ReSha game.
+
+### Why should anyone play this?
+
+This game is meant to demo ReSha. It should be a short, casual experience with focus on finding equipment and working on a good way to mix and match them to play through the dungeon. Another target may be skills.
+
+
+## [UNNAMED 2]
+
 This game should be a demo or teaser and can be used to test mechanics. It is a short, limited-scope game in the ReSha world. It should be a 2D RPG to make development and playing simple. The target is a few hours of game-play max.
 
 ### Story
@@ -28,7 +41,7 @@ One idea I have in mind is to start out as a slime in the big mud pool, where yo
 This game is meant to demo ReSha. It's main value for a player is the story.
 
 
-## [UNNAMED 2]
+## [UNNAMED 3]
 
 This game should be a demo or teaser and can be used to test mechanics. It is a short, limited-scope game in the ReSha world. It is meant to be a 3D arena game where players will be pitched against AI opponents and other players. They can select from pre-defined heros and skillsets and battle alone or  as a group against AI or other players in the style of "n vs AI" (scaled to the number of players in a group), "1 vs 1", "4 vs 4", "battle royale" with the modes "capture the flag", "last one standing", "capture and defend", etc.
 
