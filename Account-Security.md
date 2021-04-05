@@ -1,0 +1,3 @@
+Account management should be done entirely in an app. Upon login, the account is bound to the smartphone, and moving it to a new device should be challenging, but possible. Challenging means that there are several security mechanisms in place.
+
+In order to login, a game will display a 2D code, which has to be scanned by the app. The app will then verify the login. It's passwordless and simple 99% of the time.
